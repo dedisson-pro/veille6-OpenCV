@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Veille Technologique - OpenCV</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #f1f5f9;
+        }
+
+        header {
+            background: linear-gradient(90deg, #1e3a8a, #2563eb);
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #38bdf8;
+            border-bottom: 2px solid #38bdf8;
+            padding-bottom: 10px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        code {
+            background: #020617;
+            padding: 10px;
+            display: block;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>OpenCV</h1>
+    <p>Vision par ordinateur & Intelligence Artificielle</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>1. Présentation</h2>
+        <p>
+            OpenCV (Open Source Computer Vision Library) est une bibliothèque open-source dédiée
+            à la vision par ordinateur et au traitement d’image.
+        </p>
+        <ul>
+            <li>Langages : Python, C++, Java</li>
+            <li>Utilisé pour l'IA visuelle</li>
+            <li>Très utilisé en industrie</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>2. Importance</h2>
+        <ul>
+            <li>Reconnaissance faciale</li>
+            <li>Surveillance intelligente</li>
+            <li>Véhicules autonomes</li>
+            <li>Fintech (KYC, vérification d’identité)</li>
+            <li>Santé et agriculture</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>3. Fonctionnalités</h2>
+        <ul>
+            <li>Traitement d'image (gris, flou, filtres)</li>
+            <li>Détection d’objets</li>
+            <li>Analyse vidéo en temps réel</li>
+            <li>Intégration avec l’IA</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>4. Exemple de Code</h2>
+        <code>
+import cv2
+
+image = cv2.imread("image.jpg")
+gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+
+cv2.imshow("Image", gray)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+        </code>
+    </div>
+
+    <div class="card">
+        <h2>5. Tendances (2024-2026)</h2>
+        <ul>
+            <li>Fusion avec l’IA générative</li>
+            <li>Edge computing (traitement local)</li>
+            <li>Automatisation des documents (OCR)</li>
+            <li>Sécurité et détection de fraude</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>6. Comparaison</h2>
+        <ul>
+            <li>OpenCV : rapide et gratuit</li>
+            <li>TensorFlow : IA avancée</li>
+            <li>PyTorch : recherche</li>
+            <li>YOLO : détection rapide</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>7. Cas d’usage en entreprise</h2>
+        <ul>
+            <li><strong>Assurance :</strong> Analyse automatique des dégâts (voitures, maisons)</li>
+            <li><strong>Banque / Fintech :</strong> Vérification d’identité (KYC)</li>
+            <li><strong>Sécurité :</strong> Surveillance intelligente et détection d’anomalies</li>
+            <li><strong>Santé :</strong> Analyse d’images médicales</li>
+            <li><strong>Commerce :</strong> Analyse du comportement des clients</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>8. Limites</h2>
+        <ul>
+            <li>Pas une IA complète</li>
+            <li>Besoin de modèles externes</li>
+            <li>Complexité avancée</li>
+        </ul>
+    </div>
+
+</section>
+
+<footer>
+    <p>Réalisée par SOHO Developers Data IA</p>
+</footer>
+
+</body>
+</html>
